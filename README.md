@@ -6,12 +6,6 @@ something goes down and again when it recovers.
 
 Built with FastAPI, PostgreSQL, Celery and Redis, running as a Docker Compose stack.
 
-**Live demo:**
-https://uptimemonitoringservice.dev/
-
-Sign in as `demo@example.com` / `demo_password_123`. Registration is closed;
-see the note on SSRF below for why.
-
 ![alt text](<Screenshot1.png>)
 
 ## What it does
